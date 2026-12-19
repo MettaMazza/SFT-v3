@@ -826,3 +826,14 @@ AGENT.md           for an AI or skeptic: why there is no degree of freedom to ch
 
 *Smithian Fold Theory — Maria Smith, Ernos Labs. The constants of nature are not
 free. They are forced.*
+
+---
+
+## License
+
+Copyright 2026 Maria Smith / Ernos Labs.
+
+- **Code & software artifacts:** [Apache License 2.0](LICENSE) — free to use, modify, and distribute for any purpose with attribution (preserve [NOTICE](NOTICE)).
+- **Papers, manuscripts, and documentation:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DOCS) — free to share and adapt for any purpose with credit to Maria Smith / Ernos Labs.
+
+Third-party components, external datasets, and upstream dependencies retain their own terms.

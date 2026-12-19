@@ -11,7 +11,9 @@ authors:
     given-names: Maria
     affiliation: Ernos Labs
 repository-code: "https://github.com/MettaMazza/Smithian-Fold-Theory-Of-Everything"
-license: CC-BY-4.0
+license:
+  - Apache-2.0
+  - CC-BY-4.0
 abstract: >-
   An exact Smithian derivation of the declared mathematical sciences of
   classical and quantum computation, with a proof-carrying Fold Machine,
